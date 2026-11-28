@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hi 👋, I'm Nicole Abreu</h1
+  <h1>Hi 👋, I'm Nicole! </h1
   <h3>Epidemiologia | Ciência de Dados em Saúde | Pesquisa</h3>
   <p>
     <img src="https://komarev.com/ghpvc/?username=abreunicole&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
